@@ -19,7 +19,7 @@ settings:
 
 packages:
   SwiftDiffs:
-    url: https://github.com/jeanduplessis/swift-diffs.git
+    url: https://github.com/aegis-ventures-ai/swift-diffs.git
     from: 1.0.0
 
 targets:
