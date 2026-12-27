@@ -2,6 +2,10 @@
 
 This file records changes pushed for local Argus releases. New entries use a `YYYY-MM-DD` heading and link to their commit or commits.
 
+## 2026-12-27
+
+- Argus now fetches the `swift-diffs` package from its new address, `aegis-ventures-ai/swift-diffs`. The version is the same. ([961d2a3](https://github.com/jeanduplessis/argus/commit/961d2a3c0c6e94a46f004b74e728bdb4ffdeb09a))
+
 ## 2026-10-28
 
 - Switching to a Workspace with many Git changes no longer freezes Argus until the Changes count appears. The Changes View now builds only the rows you can see, and builds more as you scroll, even while it is hidden behind Files or Notes. The section right-click menu (Stage All, Discard All, and so on) now opens from the section header. ([26e59c9](https://github.com/jeanduplessis/argus/commit/26e59c907e9412e9ea07154437b3a611e042bbdf))
