@@ -1332,7 +1332,7 @@
 			mainGroup = 325E76CB57DF9FB54CCFB2D9;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				60BD96AF3AC3C6879CED8E00 /* XCRemoteSwiftPackageReference "swift-diffs" */,
+				DD7DAFBB6FB4B5CA94C1F43B /* XCRemoteSwiftPackageReference "swift-diffs" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 47BC0BB82D5E0F1DEC663EAD /* Products */;
@@ -1997,9 +1997,9 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		60BD96AF3AC3C6879CED8E00 /* XCRemoteSwiftPackageReference "swift-diffs" */ = {
+		DD7DAFBB6FB4B5CA94C1F43B /* XCRemoteSwiftPackageReference "swift-diffs" */ = {
 			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/jeanduplessis/swift-diffs.git";
+			repositoryURL = "https://github.com/aegis-ventures-ai/swift-diffs.git";
 			requirement = {
 				kind = upToNextMajorVersion;
 				minimumVersion = 1.0.0;
@@ -2010,12 +2010,12 @@
 /* Begin XCSwiftPackageProductDependency section */
 		AD384A8B8CD031E4BE9CB4AB /* SwiftDiffs */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 60BD96AF3AC3C6879CED8E00 /* XCRemoteSwiftPackageReference "swift-diffs" */;
+			package = DD7DAFBB6FB4B5CA94C1F43B /* XCRemoteSwiftPackageReference "swift-diffs" */;
 			productName = SwiftDiffs;
 		};
 		B5EF1104CBB0AF98D5376458 /* SwiftDiffs */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 60BD96AF3AC3C6879CED8E00 /* XCRemoteSwiftPackageReference "swift-diffs" */;
+			package = DD7DAFBB6FB4B5CA94C1F43B /* XCRemoteSwiftPackageReference "swift-diffs" */;
 			productName = SwiftDiffs;
 		};
 /* End XCSwiftPackageProductDependency section */

@@ -1,10 +1,10 @@
 {
-  "originHash" : "aaa921bc5e71fde534895e6b07a9b5704161be2fee817c85b06f4f95b64fb176",
+  "originHash" : "7a73afe4de0da73ca4678cf764641e9ee06b483d4e99cc83667be1e5e6092554",
   "pins" : [
     {
       "identity" : "swift-diffs",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/jeanduplessis/swift-diffs.git",
+      "location" : "https://github.com/aegis-ventures-ai/swift-diffs.git",
       "state" : {
         "revision" : "27fd02fb08a92ee3358b3f10c3acb0fe6c8dd457",
         "version" : "1.0.0"

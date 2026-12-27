@@ -52,4 +52,4 @@ Argus renders structured diffs with `SwiftDiffs`.
 - `Argus/Services/GitPreviewService.swift`
 - `Tests/GitStatusTests/ArgusDiffRenderingTests.swift`
 - `Tests/GitStatusTests/GitPreviewServiceTests.swift`
-- https://github.com/jeanduplessis/swift-diffs
+- https://github.com/aegis-ventures-ai/swift-diffs
